@@ -72,8 +72,8 @@ GPIO triggers are listed in the comma separated `TrigGPIO.csv` file. The file ha
 person, 50 , 0 , 0.5 , 1 , 5 , 7 , 0 
 car   , 50 , 2.5 , 0.5 , 0 , 5 , 8 , 1  
 ```
-Two rules. The first set pin 7 `Pin=7` high `Inv=0` when a person is detected. The person must be in the picture for at least 1 second `Delay=1`. The pin remains high for 5 seconds when no person (or persons) are recognized `Prolong=5`. The person may stand still `Move=0`.<br>
-The second rule set pin 8 `Pin=8` low `Inv=1` when a driving car is detected.<br><br>
+Two rules. The first set pin 7 (`Pin=7`) high (`Inv=0`) when a person is detected. The person must be in the picture for at least 1 second (`Delay=1`). The pin remains high for 5 seconds when no person (or persons) are recognized (`Prolong=5`). The person may stand still (`Move=0`).<br>
+The second rule set pin 8 (`Pin=8`) low (`Inv=1`) when a driving car is detected.<br><br>
 
 ![output image]( https://qengineering.eu/images/WiringPi.webp )
 ## COCO labels
