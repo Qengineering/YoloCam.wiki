@@ -75,6 +75,24 @@ car   , 50 , 2.5 , 0.5 , 0 , 5 , 8 , 1
 Two rules. The first set pin 7 (`Pin=7`) high (`Inv=0`) when a person is detected. The person must be in the picture for at least 1 second (`Delay=1`). The pin remains high for 5 seconds when no person (or persons) are recognized (`Prolong=5`). The person may stand still (`Move=0`).<br>
 The second rule set pin 8 (`Pin=8`) low (`Inv=1`) when a driving car is detected.<br><br>
 
+### URL trigger
+URL triggers are listed in the comma separated `TrigGPIO.csv` file. The file is identical to the GPIO structure with two supplementary fields.<br/>
+| Label | Probability | Move |Area|Delay|Prolong|Pin|Inv|URL on|URL off|
+| ----  | ----------- | ---- | -- | --- | ----- | --- | --- | --- | --- |
+
+**URL on**<br/>&nbsp;&nbsp;&nbsp;&nbsp;The URL address used when a trigger is set active.<br>
+**URL off**<br/>&nbsp;&nbsp;&nbsp;&nbsp;The URL address used when a trigger is resets, after being set active.
+#### GPIO csv example
+```
+person, 50 ,    0 ,  0.5 , 1  , 0 , 100 , 0 , https://www.example.com/begin
+person, 50 , 10.5 , 50.0 , 0  , 5 ,   7 , 0 , https://www.example.com/api/startpoint , https://www.example.com/api/stoppoint
+car   , 50 , 2.5  ,  0.5 , 0 ,  5 ,  -1 , 1 ,   , https://www.example.com/api2/stoppoint
+```
+Three rules.<br>
+The first sends a request to `https://www.example.com/begin` when a person is detected. The person must be in the picture for at least 1 second (`Delay=1`). There is no pin activated due to the non-existing pin number 100. The person may stand still (`Move=0`).<br><br>
+The second rule describes a person filling the entire image (area > 50). Say, someone at your door. The trigger set pin 7 (`Pin=7`) high (`Inv=0`) when a person is detected. The person must be in the picture for at least 1 second (`Delay=1`). At the same time, a request is sent to `https://www.example.com/api/startpoint`. Once the person leaves the scene, it will take 5 Sec (`Prolong=5`) before the reset URL is activated (`URL off=https://www.example.com/api/stoppoint`).<br><br>
+The last rule will only send a request when a once-detected car leaves the scene because only the URL off is being defined (`https://www.example.com/api2/stoppoint`).<br><br>
+Please note the URL addresses have no quotation marks.<br><br>
 ![output image]( https://qengineering.eu/images/WiringPi.webp )
 ## COCO labels
 All detectable objects:
