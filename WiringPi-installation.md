@@ -1,6 +1,6 @@
 ---
 
-### :no_entry: Not applicable for the email version
+![output image](https://qengineering.eu/github/NoEmail.png)
 
 ---
 
