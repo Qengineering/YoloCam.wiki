@@ -82,7 +82,7 @@ URL triggers are listed in the comma separated `TrigGPIO.csv` file. The file is 
 
 **URL on**<br/>&nbsp;&nbsp;&nbsp;&nbsp;The URL address used when a trigger is set active.<br>
 **URL off**<br/>&nbsp;&nbsp;&nbsp;&nbsp;The URL address used when a trigger is resets, after being set active.
-#### GPIO csv example
+#### URL csv example
 ```
 person, 50 ,    0 ,  0.5 , 1  , 0 , 100 , 0 , https://www.example.com/begin
 person, 50 , 10.5 , 50.0 , 0  , 5 ,   7 , 0 , https://www.example.com/api/startpoint , https://www.example.com/api/stoppoint
