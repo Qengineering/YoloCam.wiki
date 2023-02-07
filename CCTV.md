@@ -1,8 +1,8 @@
 
 The GPIO version supports IP cameras. Now you can equip your monitor camera with a warning system!<br><br>
 Any GStreamer protocol can be used, such as RTSP, UDP or TCP.<br>
-As the underlying mechanism, we use our [RTSP-OpenCV repo](https://github.com/Qengineering/RTSP-with-OpenCV).<br>
-Here, you will also find many examples of streams, all applicable to the YoloCam.<br><br>
+As the underlying mechanism, we use our [RTSP-OpenCV repo](https://github.com/Qengineering/RTSP-with-OpenCV).<br><br>
+:point_right: Do not use high resolution streams. YoloCam works internally with 416x416 images. No need to send time consuming large frames.<br><br>
 Some examples. Please note the absence of quotation marks and the usual `cv::CAP_GSTREAMER` parameter.
 #### RTSP
 ```
