@@ -1,9 +1,8 @@
 ---
 
-### :no_entry: Not applicable for the GPIO version
+![output image](https://qengineering.eu/github/NoGPIO.png)
 
 ---
-
 :point_right: **If you use our image it's already installed.**<br/><br/>
 We use gmail as it can forward your mails to any other address.<br/>
 However, if you want to install this email engine on another RPi, here are the steps.<br/>
