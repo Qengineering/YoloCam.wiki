@@ -1,9 +1,3 @@
----
-
-### :no_entry: Not applicable for the email version
-
----
-
 The GPIO version supports IP cameras. Now you can equip your monitor camera with a warning system!<br><br>
 Any GStreamer protocol can be used, such as RTSP, UDP or TCP.<br>
 As the underlying mechanism, we use our [RTSP-OpenCV repo](https://github.com/Qengineering/RTSP-with-OpenCV).<br><br>
