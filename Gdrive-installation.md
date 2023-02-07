@@ -1,6 +1,6 @@
 ---
 
-### :no_entry: Not applicable for the GPIO version
+![output image](https://qengineering.eu/github/NoGPIO.png)
 
 ---
 
