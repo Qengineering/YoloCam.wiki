@@ -93,6 +93,7 @@ The first sends a request to `https://www.example.com/begin` when a person is de
 The second rule describes a person filling the entire image (area > 50). Say, someone at your door. The trigger set pin 7 (`Pin=7`) high (`Inv=0`) when a person is detected. The person must be in the picture for at least 1 second (`Delay=1`). At the same time, a request is sent to `https://www.example.com/api/startpoint`. Once the person leaves the scene, it will take 5 Sec (`Prolong=5`) before the reset URL is activated (`URL off=https://www.example.com/api/stoppoint`).<br><br>
 The last rule will only send a request when a once-detected car leaves the scene because only the URL off is being defined (`https://www.example.com/api2/stoppoint`).<br><br>
 Please note the URL addresses have no quotation marks.<br><br>
+### Pin layout
 ![output image]( https://qengineering.eu/images/WiringPi.webp )
 ## COCO labels
 All detectable objects:
