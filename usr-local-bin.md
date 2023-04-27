@@ -20,7 +20,7 @@ The programs found at `/usr/local/bin`
 # wait 3 Sec to stop the recorder
 sleep 3
 # copy the file
-gdrive upload $1
+gdrive files upload $1
 # see if we need to delete the original
 if [ $2 -eq 1 ]; then
     rm $1
