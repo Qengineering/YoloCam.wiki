@@ -5,37 +5,43 @@
 ---
 
 :point_right: **If you use our image it's already installed.**<br/><br/>
-Gdrive is a command-line tool for managing your Google Gdrive from the Raspberry Pi.<br/><br/>
-However, if you want to install it on another RPi, here are the steps.<br/>
-Start with the installation of Googles GO.<br/>
-#### 32-bit OS
+Gdrive is a command-line tool for managing your Google Gdrive from the Raspberry Pi.<br/>
+It is already installed. Please continue with the [Google authorization](https://github.com/Qengineering/YoloCam/wiki/Gdrive-installation/_edit#authorization-key).<br/><br/>
+If you want to install Gdrive on another RPi, follow the steps below.<br/>
+Start with the installation of Rust.<br/>
 ```
-$ wget https://go.dev/dl/go1.17.7.linux-armv6l.tar.gz
-$ sudo tar -C /usr/local -xzf go1.17.7.linux-armv6l.tar.gz
-$ export PATH=$PATH:/usr/local/go/bin
-# check the version
-$ go version
-# output go version go1.17.7 linux/arm
+$ curl https://sh.rustup.rs -sSf | sh
 ```
-#### 64-bit OS
+Select the default option 1 and once completed, check the installation.
 ```
-$ wget https://go.dev/dl/go1.17.7.linux-arm64.tar.gz
-$ sudo tar -C /usr/local -xzf go1.17.7.linux-arm64.tar.gz
-$ export PATH=$PATH:/usr/local/go/bin
-# check the version
-$ go version
-# output go version go1.17.7.7 linux/arm64
+$ rustc –version
+$ cargo –version
 ```
-The next step is building gdrive.
+The next step is building gdrive.<br>
+Start by checking the size of swap memory (`$ free -m`). It needs to be 2 GByte or more.<br>
+If required, enlarge the space by the the following commands.
 ```
-$ go get github.com/prasmussen/gdrive
-$ cd ~/go/bin
+$ sudo nano /etc/dphys-swapfile
+# set CONF_SWAPSIZE=2048 
+# save with <Ctrl><X>, <Y>, <Enter>
+```
+Now, with sufficient memory available, build the gdrive executable.
+```
+$ cd ~/gdrive
+$ cargo build --release
 $ sudo cp ./gdrive /usr/local/bin
 ```
 ## Authorization key
 The next step is getting the authorization key from Google. With the key in place, you can access your Gdrive.<br/>
-The key is only valid for the current Raspberry Pi and is located at `/home/pi/.gdrive` <br/>
+The key is only valid for the current Raspberry Pi and will be stored at `/home/pi/.config/gdrive3` <br/>
+![output image]( https://qengineering.eu/github/GoogleConfig2.webp )<br/>
 Note that everyone with access to this file has access to your Gdrive. Be careful.<br/><br/>
+The whole procedure involves many steps. Follow the guide carefully.<br>
+We start with making a new project in [Google Cloud Console](https://console.cloud.google.com/).<br>
+![output image]( https://qengineering.eu/github/GoogleNewProject.webp )<br/>
+
+
+
 Give the command `$ gdrive about` and copy-paste the URL in your browser.<br/>
 ![output image]( https://qengineering.eu/images/Gdrive_About.webp )<br/><br/>
 After logging into your Google account, you will be asked if you want to give your project access to the gdrive.<br/>
