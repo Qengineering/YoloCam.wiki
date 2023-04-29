@@ -38,11 +38,14 @@ The key is only valid for the current Raspberry Pi and will be stored at `/home/
 Note that everyone with access to this file has access to your Gdrive. Be careful.<br/><br/>
 :point_right:The whole procedure involves **many** steps. Follow the guide carefully.<br><br>
 **1** Start with making a new project in [Google Cloud Console](https://console.cloud.google.com/).<br>
+![output image]( https://qengineering.eu/github/GoogleNewProjectBuy.webp )<br/><br/>
+![output image]( https://qengineering.eu/github/GoogleNewProjectBuy2.webp )<br/><br/>
+Or<br>
 ![output image]( https://qengineering.eu/github/GoogleNewProject.webp )<br/><br/>
 **2** Give the project a name, like YoloCam.<br>
 ![output image]( https://qengineering.eu/github/GoogleNewProject2.webp )<br/>
-**3** Wait a few second until the project is created by Google.<br><br>
-**4** Select your project.<br>
+Wait a few second until the project is created by Google.<br><br>
+**3** Select your project.<br>
 ![output image]( https://qengineering.eu/github/GoogleNewProject3.webp )<br/><br/>
 **4** Select your project.<br>
 
