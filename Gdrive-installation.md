@@ -61,6 +61,21 @@ The first email address is always your Gmail. Other addresses are not possible.<
 The second one can be any valid email address. Google notifies you when the project changes.<br>
 If you want, you can upload a logo, it's not required.<br>
 ![output image]( https://qengineering.eu/github/GoogleDriveApi5c.webp )<br/><br/>
+### 9 Add a scope.<br>
+![output image]( https://qengineering.eu/github/GoogleDriveApi6.webp )<br/><br/>
+### 10 Select ..auth/drive and ..auth/drive.metadata.readonly.<br>
+![output image]( https://qengineering.eu/github/GoogleDriveApi7.webp )<br/>
+![output image]( https://qengineering.eu/github/GoogleDriveApi8b.webp )<br/>
+### 11 Save and continue.<br>
+![output image]( https://qengineering.eu/github/GoogleDriveApi9.webp )<br/>
+### 12 Give the user email address.<br>
+![output image]( https://qengineering.eu/github/GoogleDriveBpi1.webp )<br/>
+### 13 Save and continue.<br>
+![output image]( https://qengineering.eu/github/GoogleDriveBpi2.webp )<br/>
+### 14 Select OAuth client ID.<br>
+Click menu item `Credentials` - `Create credentials` - `OAuth client ID`<br>
+![output image]( https://qengineering.eu/github/GoogleDriveBpi3.webp )<br/>
+
 
 
 
