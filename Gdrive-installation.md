@@ -6,7 +6,7 @@
 
 :point_right: **If you use our image it's already installed.**<br/><br/>
 Gdrive is a command-line tool for managing your Google Gdrive from the Raspberry Pi.<br/>
-It is already installed. Please continue with the [Google authorization](https://github.com/Qengineering/YoloCam/wiki/Gdrive-installation/_edit#authorization-key).<br/><br/>
+It is already installed. Please continue with the [Google authorization](https://github.com/Qengineering/YoloCam/wiki/Gdrive-installation/#authorization-key).<br/><br/>
 If you want to install Gdrive on another RPi, follow the steps below.<br/>
 Start with the installation of Rust.<br/>
 ```
