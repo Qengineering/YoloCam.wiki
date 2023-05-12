@@ -13,7 +13,7 @@ sudo nano /etc/dphys-swapfile
 sudo /etc/init.d/dphys-swapfile stop
 sudo /etc/init.d/dphys-swapfile start
 ```
-![output image](https://qengineering.eu/my_gallery/Swap1_2048.png)<br>
+![output image](https://qengineering.eu/my_gallery/Swap1_2048.webp)<br>
 ### Installed software
 - **OpenCV 4.5.2**. The [lite](https://qengineering.eu/install-opencv-lite-on-raspberry-pi.html) version.
 - **ncnn**. A deep learning framework. See our [website](https://qengineering.eu/install-ncnn-on-raspberry-pi-4.html).
