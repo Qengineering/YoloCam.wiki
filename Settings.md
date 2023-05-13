@@ -20,6 +20,6 @@ You have the following settings:<br/>
 | print_out |:heavy_check_mark:|:heavy_check_mark:| 1 | `1` prints the detected objects on the terminal screen, `0` disables printing. |
 | show_out |:heavy_check_mark:|:heavy_check_mark:| 1 | `1` shows camera recording with objects on Rpi, `0` hides the window. |
 | guard_temp |:heavy_check_mark:|:heavy_check_mark:| 1 |`1` activates overheating protection (above 75 °C, fewer frames are analyzed), '0' disables protection.|
-| mjpeg_port |:heavy_check_mark:| | 0 | Port number for remote viewing with browser in your network.<br>`0` disables the function. |
+| [mjpeg_port](https://github.com/Qengineering/YoloCam/wiki/Remote-viewing) |:heavy_check_mark:| | 0 | Port number for remote viewing with browser in your network.<br>`0` disables the function. |
 | alive |:heavy_check_mark:|:heavy_check_mark:| 1 |  `1` enables software watchdog. Highly recommended! `0` disables the watchdog. |
 
