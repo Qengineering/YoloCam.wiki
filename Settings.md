@@ -11,7 +11,6 @@ You have the following settings:<br/>
 | cam_name | |:heavy_check_mark:| name_ID |The camera ID will appear in your emails (in case you have more cameras active). |   
 | email | |:heavy_check_mark:| none | Your personal e-mail address where the e-mails will be sent. `None` disables email notification. |
 | gmail | |:heavy_check_mark:| johndoe@gmail.com | Your gmail account used for storage and re-directing emails. |
-| CCTV  |:heavy_check_mark:| | none | Camera IP address (RTSP - UDP - TCP streaming). |
 | recording | |:heavy_check_mark:| 1 | `1` enables recording, `0` disables recording. |
 | rec_prolong | |:heavy_check_mark:| 10 | Extends the recording by `x` seconds after an event.<br/>It avoids a succession of tiny recordings: the postman rings - the postman leaves (to check the back door) - the postman comes back on the scene (no one at the back door) - the postman leaves (writes a note in his car) - the postman comes back - and so on.|
 | rec_max_time | |:heavy_check_mark:| 3600 | Maximum duration of a recording in seconds. Zero (0) disables the limitation. |
@@ -21,6 +20,6 @@ You have the following settings:<br/>
 | print_out |:heavy_check_mark:|:heavy_check_mark:| 1 | `1` prints the detected objects on the terminal screen, `0` disables printing. |
 | show_out |:heavy_check_mark:|:heavy_check_mark:| 1 | `1` shows camera recording with objects on Rpi, `0` hides the window. |
 | guard_temp |:heavy_check_mark:|:heavy_check_mark:| 1 |`1` activates overheating protection (above 75 °C, fewer frames are analyzed), '0' disables protection.|
-| zoom |:heavy_check_mark:| | 1.0 | Zoom factor `(1.0 <= Zoom <= 4.0)`. Zoom greater than 1.5 will lower the FPS. |
+| mjpeg_port |:heavy_check_mark:| | none | Port number for remote view by browser. |
 | alive |:heavy_check_mark:|:heavy_check_mark:| 1 |  `1` enables software watchdog. Highly recommended! `0` disables the watchdog. |
 
