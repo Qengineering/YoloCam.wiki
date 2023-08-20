@@ -7,12 +7,12 @@ A trigger warns you when a particular object is detected. There are three types 
 The first two are available in the email version, the latter only on the GPIO YoloCam.<br/>
 Different triggers can be combined. <br/><br/>
 The trigger files are found at `/mnt/WRdisk/`.<br/>
-The `/mnt/WRdisk/` location is only folder which can be writen even with the overlay function active. All the other folders will not hold their data after a reboot. See the [overlay](https://github.com/Qengineering/RPiMotionCam/wiki) item for more information.<br/><br/>
+The `/mnt/WRdisk/` location is the only folder which can be written even with the overlay function active. All the other folders will not hold their data after a reboot. See the [overlay](https://github.com/Qengineering/YoloCam/wiki/Overlay) item for more information.<br/><br/>
 :point_right: Because the triggers are loaded during booting, changes will not take effect until you restart the YoloCam.<br><br>
 ![output image](https://qengineering.eu/images/WRdiskYoloCam.png)<br/><br/>
 
 ### Recording trigger
-Recoding triggers are listed in the comma separated `TrigRec.csv` file. The file has the following structure.<br/>
+Recoding triggers are listed in the comma-separated `TrigRec.csv` file. The file has the following structure.<br/>
 | Label | Probability | Move |Area|
 | ----  | ----------- | ---- | -- |
 
@@ -36,12 +36,12 @@ The recording stops when all triggers are inactive or when the maximum record du
 Note, the recording will prolong some extra seconds (setting _prolong_).<br/><br/>
 There may be more identical objects detected, five cars for instance. In that case, each object is tested individually against the trigger conditions. As soon as one meets, the trigger fires.
 
-### Email trigger
-Email triggers are listed in the comma separated `TrigMail.csv` file. The file has the following structure.<br/>
+### Email Trigger
+Email triggers are listed in the comma-separated `TrigMail.csv` file. The file has the following structure.<br/>
 | Label | Probability | Move |Area|Prio |
 | ----  | ----------- | ---- | -- | --- |
 
-**Prio**<br/>&nbsp;&nbsp;&nbsp;&nbsp;Prioritize the events. A higher priority event can still send an email even if sending is blocked by a lower priority trigger. Remember, once an email is sent, there is a brief time before a next email can be sent, set by the setting _no_sec_mail_. This blocking mechanism is now governed by the priority scheme.
+**Prio**<br/>&nbsp;&nbsp;&nbsp;&nbsp;Prioritize the events. A higher priority event can still send an email even if sending is blocked by a lower priority trigger. Remember, once an email is sent, there is a brief time before the next email can be sent, set by the setting _no_sec_mail_. This blocking mechanism is now governed by the priority scheme.
 #### Email csv example
 ```
 person , 50 , 10.5 , 0.5 , 2  
@@ -58,7 +58,7 @@ Since the trigger algorithm ignores the _prio_ condition, you can use the email 
 Preview of an email. In the diagram, Prio 0 means not active.<br>
 ![output image](https://qengineering.eu/images/EmailExampleYoloCam2.png)<br/><br/>
 
-### GPIO trigger
+### GPIO Trigger
 GPIO triggers are listed in the comma separated `TrigGPIO.csv` file. The file has the following structure.<br/>
 | Label | Probability | Move |Area|Delay|Prolong|Pin|Inv|
 | ----  | ----------- | ---- | -- | --- | ----- | --- | --- |
@@ -75,13 +75,13 @@ car   , 50 , 2.5 , 0.5 , 0 , 5 , 8 , 1
 Two rules. The first set pin 7 (`Pin=7`) high (`Inv=0`) when a person is detected. The person must be in the picture for at least 1 second (`Delay=1`). The pin remains high for 5 seconds when no person (or persons) are recognized (`Prolong=5`). The person may stand still (`Move=0`).<br>
 The second rule set pin 8 (`Pin=8`) low (`Inv=1`) when a driving car is detected.<br><br>
 
-### URL trigger
-URL triggers are listed in the comma separated `TrigGPIO.csv` file. The file is identical to the GPIO structure with two supplementary fields.<br/>
+### URL Trigger
+URL triggers are listed in the comma-separated `TrigGPIO.csv` file. The file is identical to the GPIO structure with two supplementary fields.<br/>
 | Label | Probability | Move |Area|Delay|Prolong|Pin|Inv|URL on|URL off|
 | ----  | ----------- | ---- | -- | --- | ----- | --- | --- | --- | --- |
 
 **URL on**<br/>&nbsp;&nbsp;&nbsp;&nbsp;The URL address used when a trigger is set active.<br>
-**URL off**<br/>&nbsp;&nbsp;&nbsp;&nbsp;The URL address used when a trigger is resets, after being set active.
+**URL off**<br/>&nbsp;&nbsp;&nbsp;&nbsp;The URL address used when a trigger resets after being set active.
 #### URL csv example
 ```
 person, 50 ,    0 ,  0.5 , 1  , 0 , 100 , 0 , https://www.example.com/begin
