@@ -5,6 +5,6 @@ You _**must**_ use a heat sink to cool the Rpi. Without proper cooling, the CPU 
 > Raspberry Pi Zero 2 W heatsink.
 
 There are situations where the Raspberry Pi gets too hot even with cooling. Think of the windowsill behind glass in full sun.<br>
-We have therefore built extra security into the software. Once the temperature reaches 75 °C (167 °F), some additional frames are skipped. It will lower the overall FPS hence the heat build up. This mechanism is friendlier than the 60% CPU speed drop from the throttling. It is activated by the `guard_temp` setting.<br><br>
+We have therefore built extra security into the software. Once the temperature reaches 75 °C (167 °F), some additional frames are skipped. It will lower the overall FPS hence the heat build-up. This mechanism is friendlier than the 60% CPU speed drop from the throttling. It is activated by the `guard_temp` setting.<br><br>
 ![output image](https://qengineering.eu/images/RPi3BCooling2.webp)
-> Raspberry Pi Zero 3B+ heatsink.
+> Raspberry Pi 3B+ heatsink.
