@@ -1,4 +1,4 @@
-## Auto start
+## Autostart
 The autostart is defined in `/etc/xdg/lxsession/LXDE-pi/autostart`<br/>
 Once opened you see:
 ```
