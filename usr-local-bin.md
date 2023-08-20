@@ -10,7 +10,7 @@ The programs found at `/usr/local/bin`
 | MkRecDir.sh ||:heavy_check_mark:| Makes the recordings folder. |
 | opencv_ |:heavy_check_mark:|:heavy_check_mark:| OpenCV executables (don't remove). |
 | setup_vars_opencv4.sh |:heavy_check_mark:|:heavy_check_mark:| OpenCV script (don't remove). |
-| StartCam.sh |:heavy_check_mark:|:heavy_check_mark:| Start script, see [auto start](https://github.com/Qengineering/RPiMotionCam/wiki/Auto-start#auto-start). |
+| StartCam.sh |:heavy_check_mark:|:heavy_check_mark:| Start script, see [auto start](https://github.com/Qengineering/YoloCam/wiki/Autostart). |
 | YoloCamRpi |:heavy_check_mark:|:heavy_check_mark:| The YoloCam application. |
 
 ### Google.sh
