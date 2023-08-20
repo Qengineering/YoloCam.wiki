@@ -1,6 +1,6 @@
 ## Software writing.
 
-The software of the YoloCam is in pure C++. All sources are available, so you can modify the application to your needs, if you like. Only the libYoloCamRpi.so, with its detection of the 80 COCO labels, is write protected. In other words, you can not change the software to detect other objects. In the near future, an additional extension will make this possible.<br><br> 
+The software of the YoloCam is in pure C++. All sources are available, so you can modify the application to your needs if you like. Only the libYoloCamRpi.so, with its detection of the 80 COCO labels, is write-protected. In other words, you can not change the software to detect other objects. In the near future, an additional extension will make this possible.<br><br> 
 ### Tips before starting.
 - Before writing any software, disable the **Alive** function. It is done by setting `Alive = 0` in the `/mnt/WRdisk/settings.txt` file.<br> Otherwise, your Raspberry Pi will automatically reboot every hour since Alive is missing a working YoloCam.
 - Remove the overlay if set. With the overlay function active, all your hard work is lost after a reboot.
@@ -20,10 +20,10 @@ sudo /etc/init.d/dphys-swapfile start
 - **Code::Blcks**. A C++ IDE and compiler shell.
 ### Synchronization.
 #### GPIO version.
-The GPIO version works with one process. Every algorithm is executed in sequence in one large while-loop. Due to the LCCV camera interface, you don't have any time delays as the most recent frame is always sent to the deep learning model.
+The GPIO version works with one process. Every algorithm is executed in sequence in one large while loop. Due to the LCCV camera interface, you don't have any time delays as the most recent frame is always sent to the deep learning model.
 #### Email version.
 The email version works with more processes. They must be tuned carefully, or else minutes of delay in the frame sequence will result.<br>
-The camera frame rate is defined in `/etc/rc.local`. It is set at 15 FPS or 66.6 mSec per frame. Your main loop must process the frames with the same or a higher speed to prevent a buffer overflow. With the HLS stream buffering minutes of video, it will happen only after a while. Meanwhile, your recognition software is increasingly lagging.<br>
+The camera frame rate is defined in `/etc/rc.local`. It is set at 15 FPS or 66.6 mSec per frame. Your main loop must process the frames at the same or a higher speed to prevent a buffer overflow. With the HLS stream buffering minutes of video, it will happen only after a while. Meanwhile, your recognition software is increasingly lagging.<br>
 It is not possible to process 15 FPS with the Yolo deep learning model. A few frames per second is the maximum. It forces you to skip frames.<br>
 The number of skipped frames is calculated by the inference time of the Yolo model divided by 66.6 mSec. 
 In `main.cpp` at line 300 you find the routine.
@@ -38,7 +38,7 @@ In `main.cpp` at line 300 you find the routine.
             Skip = ceil(Inference/44.44);
         }
         else{
-            //when temperatur is low, you can use the 'normal' 66.66 mSec interval
+            //when temperature is low, you can use the 'normal' 66.66 mSec interval
             Skip = ceil(Inference/66.66);
         }
         //flush the buffer
