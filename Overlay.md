@@ -7,7 +7,7 @@ Use the menu option `Performance` in the Raspberry Pi Configuration to enable th
 ![output image]( https://qengineering.eu/images/OverlayYoloCam.png )<br/><br/>
 To remove the overlay, reverse the procedure.<br/><br/>
 Two remarks.<br/>
-- Make sure you have enough RAM to record, especially if you have an Rpi Zero 2 with only 512 MB. Use `$free -m` to check the available space. As a rule of thumb, 1 minute of mp4 takes about 4 to 6 MB.
-- When you **start programming, remove the overlay** beforehand! Otherwise, you will generate new code that will work fine as long as the power remains.<br/>
+- Make sure you have enough RAM to record, especially if you have a Rpi Zero 2 with only 512 MB. Use `$free -m` to check the available space. As a rule of thumb, 1 minute of mp4 takes about 4 to 6 MB.
+- When you **start programming, remove the overlay** beforehand! Otherwise, you will generate a new code that will work fine as long as the power remains.<br/>
 After a reboot, you lose all the hard work. Speaking from experience!<br/><br/>
 
