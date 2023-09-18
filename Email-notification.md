@@ -1,7 +1,6 @@
 ---
 
 ![output image](https://qengineering.eu/github/NoGPIO.png)<br/><br/>
-**:point_right: If you use our image it's already installed.**<br/><br/>
 We use Gmail as it can forward your emails to any other address.
 
 ---
