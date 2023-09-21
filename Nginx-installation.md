@@ -205,3 +205,29 @@ The last action is the `/var/www/html/index.html` page
 </body>
 </html>
 ```
+### More FPS?
+The resolution of the HLS stream has some bearing on the overall FPS of the AI part. The smaller the resolution, the higher the FPS you get.<br>
+You can alter the resolution with the ffmpeg instruction in the `/etc/rc.local` file. At the end, you will find the statement.
+```
+$ sudo nano /etc/rc.local
+
+#start streaming (notice the & at the end)
+ffmpeg -input_format h264 -f video4linux2 -video_size 1296x972  -framerate 15 -i /dev/video0 -c:v copy -an -f flv rtmp://localhost/live/rpi &
+```
+You may change it to
+```
+ffmpeg -input_format h264 -f video4linux2 -video_size 640x480  -framerate 20 -i /dev/video0 -c:v copy -an -f flv rtmp://localhost/live/rpi &
+```
+| Resolution | FPS|
+| ---- | ---- |
+| 1296 x 972 | 3.6 |
+| 640 x 480 | 5.0 |
+
+Don't fall into the 'over-framing' culprit. You must give the AI part some breathing space. You will see it on the CPU usage graph at the top of your screen. A fully filled 79%, without spikes, indicates an overflow in the frame buffer. It results in an incremental latency of up to 60 seconds. (max HLS buffer).<br>
+![CPU smother](https://qengineering.eu/github/CPU_smother.png)<br>
+It can be the case if you stream at `640x480 @25 FPS`. You will get a very nice AI FPS of 5.6, however, the time lag starts to build up.<br>
+And, after all, you will always detect the bear in the backyard, no matter if you have two or five frames per second. 
+
+
+
+
