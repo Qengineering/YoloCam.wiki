@@ -1,0 +1,1 @@
+YoloCam works with most webcams. You only have to modify one line in the /etc/rc.local script and it works.
