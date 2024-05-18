@@ -28,8 +28,8 @@ ffmpeg -f v4l2 -input_format yuyv422 -video_size 1280x960 -framerate 10 -i /dev/
 ```
 ![output image]( https://qengineering.eu/github/RC_Local.png )<br><br>
 You can alter the resolution to any size in the list generated with the `ffmpeg -f v4l2 -list_formats all -i /dev/video` command. However, be careful with the framerate. Too high a resolution may crash or freeze your Raspberry Pi.
-#### Lower Framerate.
-YoloCam, like the rest of the Raspberry Pi, works internally with H264-encoded video streams. Not surprisingly, the RaspiCam streams in H264 as well.<br>However, most webcams don't support H264; they typically use raw YUYV422 or MJPEG compression. YoloCam needs to convert these formats to H264. This process consumes some CPU time, which is why your AI framerate drops to approximately 1.2 - 1.75 FPS.<br>
+#### Lower FPS.
+YoloCam, like the rest of the Raspberry Pi, works internally with H264-encoded video streams. Not surprisingly, the RaspiCam streams in H264 as well.<br>However, most webcams don't support H264; they typically use raw YUYV422 or MJPEG compression. YoloCam needs to convert these formats to H264. This process consumes some CPU time, which is why your AI framerate drops to approximately **1.2 - 1.75 FPS**.<br>
 
 Furthermore, the processing of frames is intermittent. Typically, five or six frames are analyzed, followed by a short pause, after which the next batch of frames is processed. This somewhat stuttering behaviour does not affect your object detection and has the added benefit of reducing heat development.<br>
 
