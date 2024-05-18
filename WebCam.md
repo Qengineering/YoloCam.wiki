@@ -34,5 +34,5 @@ YoloCam works internally with H264-encoded video streams. Not surprisingly, the 
 Furthermore, the processing of frames is intermittent. Typically, five or six frames are analyzed, followed by a short pause, after which the next batch of frames is processed. This somewhat stuttering behaviour does not affect your object detection and has the added benefit of reducing heat development.<br>
 
 The web server, on the other hand, still provides a smooth stream at the specified frame rate.<br>
-Also, do not increase the frame rate unnecessarily to keep your CPU load low.
+Again, do not increase the frame rate unnecessarily to keep your CPU load low.
 
