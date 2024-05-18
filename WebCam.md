@@ -10,7 +10,7 @@ You will get some output like the screen dump below.<br>
 ![output image]( https://qengineering.eu/github/YUYV422.png )<br><br>
 As you can see, this webcam (our Logitech 720), supports various YUYV422 formats.<br>
 You can choose the format you like, for instance, 640x480 or 1280x960.<br>
-Strange as it may sound, we cannot handle mjpeg streams.<br><br>
+Strange as it may sound, we cannot handle mjpeg streams as their decoding asks too much CPU time.<br><br>
 The next action is modifying the `/etc/rc.local` script.<br>
 During booting, this script is executed. Here, we initiate the FFmpeg stream to the HLS stream of the Nginx web server.<br>
 ```
